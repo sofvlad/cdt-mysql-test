@@ -1,0 +1,8 @@
+.DS_Store
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
+/.github
+errors.txt
